@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Biodata</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    
+    /* HEADER */
+    .header {
+      background: #f1f1f1;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ccc;
+    }
+    .brand {
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .menu a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+    }
+    .menu a:hover { text-decoration: underline; }
+
+    section { padding: 30px; }
+    h2 { margin: 10px 0; text-align: center; }
+    p { margin: 5px 0; }
+
+    table { border-collapse: collapse; width: 100%; margin-top: 15px; }
+    td, th { border: 1px solid #ccc; padding: 20px; text-align: center; vertical-align: middle; }
+  </style>
+</head>
+<body>
+
+  <!-- Section 1: Header dengan Menu -->
+  <div class="header">
+    <div class="brand">Brand</div>
+    <div class="menu">
+      <a href="#home">Header</a>
+      <a href="#biodata">Biodata</a>
+      <a href="#portfolio">Portfolio</a>
+    </div>
+  </div>
+
+  <!-- Section 2: Judul Kiri, Gambar Kanan -->
+  <section id="home">
+    <table>
+      <tr>
+        <td style="width:60%; text-align:left;">
+          <h2>Selamat Datang di Website Saya</h2>
+          <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+          <a href="#biodata">Pelajari Lebih Lanjut</a>
+        </td>
+        <td style="width:40%;">
+          <img src="https://via.placeholder.com/600x400" alt="Foto Profil">
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Section 3: About Me / Biodata -->
+  <section id="biodata">
+    <h2>About Me</h2>
+    <p style="text-align:center;">A brief introduction about myself</p>
+    <table>
+      <tr>
+        <td>Full Name</td>
+        <td>Education</td>
+        <td>Pekerjaan</td>
+      </tr>
+      <tr>
+        <td>Contact</td>
+        <td>Hobi</td>
+        <td>Alamat</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Section 4: Portofolio -->
+  <section id="portfolio">
+    <h2>Portofolio</h2>
+    <table>
+      <tr>
+        <td>
+          <img src="https://via.placeholder.com/350x200" alt="Proyek 1"><br>
+          <b>Proyek 1</b><br>Deskripsi proyek 1.
+        </td>
+        <td>
+          <img src="https://via.placeholder.com/350x200" alt="Proyek 2"><br>
+          <b>Proyek 2</b><br>Deskripsi proyek 2.
+        </td>
+        <td>
+          <img src="https://via.placeholder.com/350x200" alt="Proyek 3"><br>
+          <b>Proyek 3</b><br>Deskripsi proyek 3.
+        </td>
+      </tr>
+    </table>
+  </section>
+
+</body>
+</html>
